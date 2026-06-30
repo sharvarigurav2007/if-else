@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div style="text-align: center;" class="container">
+
+        <h1>Leap Year</h1>
+
+        <script>
+            let year = prompt("Enter a year:");
+
+            if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
+                console.log("Leap Year");
+            } else {
+                console.log("Not a Leap Year");
+            }
+        </script>
+
+    </div>
+
+</body>
+
+</html>
